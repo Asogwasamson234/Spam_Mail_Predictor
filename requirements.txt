@@ -1,3 +1,7 @@
 pandas
 numpy
 scikit-learn
+flask>=2.0.0
+flask-cors>=3.0.10
+waitress>=2.0.0
+gunicorn>=20.1.0  # For Linux/Mac
