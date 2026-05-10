@@ -1,4 +1,20 @@
-
-**/__pycache__/
+# Python
+__pycache__/
 *.py[cod]
-.gitignore
+venv/
+env/
+.env
+
+# Model files (optional - include if you want to retrain on server)
+# models/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# NLTK data
+nltk_data/
